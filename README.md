@@ -41,6 +41,8 @@ quien visita tu página.
   completa está en [`app/NOVEDADES.md`](app/NOVEDADES.md).
 - **Aviso legal** propio en cada página y **política de privacidad** ya hecha (RGPD).
 - **Tus datos son tuyos:** descárgalos en un archivo o borra tu cuenta cuando quieras.
+- **Cambio rápido de usuario:** las cuentas se recuerdan en el dispositivo y se cambia con un toque desde tu foto.
+- **Código de recuperación:** si olvidas el usuario o la contraseña, recuperas la cuenta con tu código.
 - **App para Android** que se conecta a tu servidor por tu dominio o por la wifi de casa, y en
   iPhone se puede añadir a la pantalla de inicio.
 
@@ -134,6 +136,8 @@ must type `BORRAR` to confirm). The install, update and uninstall scripts speak 
 | **Modo oscuro** | **Pantalla de entrada** |
 | ![Ajustes](docs/capturas/ajustes.png) | ![Ver en PC](docs/capturas/ver-pc.png) |
 | **Ajustes**: dirección y dominio propio | **Ver mi página** en móvil, tablet o PC |
+| ![Cambio rápido de usuario](docs/capturas/cambio-usuario.png) | ![Elegir cuenta](docs/capturas/elegir-cuenta.png) |
+| **Cambio rápido de usuario** desde tu foto | **Elige una cuenta** recordada al entrar |
 
 </details>
 
