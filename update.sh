@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Actualiza EnlacesPanel a la última versión de GitHub, sin tocar tus datos.
 #
-# Uso en el servidor (mini PC, Raspberry Pi o cualquier Linux con Docker), por SSH:
+# Uso en tu servidor (Raspberry Pi, mini PC o cualquier Linux con Docker), por SSH:
 #   curl -fsSL https://raw.githubusercontent.com/iaonlineapps/enlacespanel/main/update.sh | bash
 # o, desde la carpeta de EnlacesPanel:
 #   ./update.sh
@@ -71,7 +71,7 @@ main() {
     root chmod -R a+rX app
 
     # 3. Reconstruir y arrancar
-    say "Reconstruyendo (tarda un par de minutos)"
+    say "Reconstruyendo (en una Raspberry Pi tarda un par de minutos)"
     root docker compose build
     root docker compose up -d
     root docker image prune -f >/dev/null 2>&1 || true
