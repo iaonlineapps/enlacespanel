@@ -3,6 +3,10 @@
 <!-- La versión más nueva va arriba. El número está en app/VERSION y se ve en Cuenta → Acerca de.
      La app de Android tiene sus propias novedades en android/src/main/res/raw/novedades.md. -->
 
+## 0.5.5
+- Funciona igual en una **Raspberry Pi o en un mini PC** (o cualquier ordenador con Linux y Docker). Las guías de Pangolin y del proxy en Ajustes hablan ahora de «tu servidor» en vez de «la Raspberry».
+- Arreglado un fallo que podía impedir que el servidor arrancara al instalarlo de cero.
+
 ## 0.5.4
 - **Pie de página nuevo:** abajo del todo sale ahora «Proyecto sin ánimo de lucro, gratis y sin anuncios · App creada con ayuda de inteligencia artificial (IA) · © 2026 IA Online Apps · Uso personal no comercial».
 

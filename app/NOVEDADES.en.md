@@ -2,6 +2,10 @@
 
 <!-- Newest version on top. The Spanish list is in NOVEDADES.md. -->
 
+## 0.5.5
+- Works the same on a **Raspberry Pi or a mini PC** (or any computer with Linux and Docker). The Pangolin and proxy guides in Settings now say «your server» instead of «the Raspberry Pi».
+- Fixed a bug that could stop the server from starting on a fresh install.
+
 ## 0.5.4
 - **New footer:** at the very bottom you now see «Non-profit project, free and ad-free · App made with the help of artificial intelligence (AI) · © 2026 IA Online Apps · Personal, non-commercial use».
 
