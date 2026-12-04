@@ -44,7 +44,7 @@ jobs:
             type=sha,format=short
           labels: |
             org.opencontainers.image.title=EnlacesPanel
-            org.opencontainers.image.description=Tu página de enlaces en casa, ligera y pensada para Raspberry Pi
+            org.opencontainers.image.description=Tu página de enlaces en casa, ligera, para Raspberry Pi o mini PC
             org.opencontainers.image.licenses=PolyForm-Noncommercial-1.0.0
 
       - uses: docker/build-push-action@v6

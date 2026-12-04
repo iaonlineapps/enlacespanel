@@ -4,7 +4,7 @@
 
 Tu página de enlaces ("link in bio") en tu propio servidor, **gratis y sin cuotas**. Una sola
 dirección para poner en Instagram, TikTok o tu tarjeta de visita, con todos tus enlaces dentro.
-Pensado para una Raspberry Pi 3, 4 o 5 (funciona en cualquier Linux con Docker). Muy ligero
+Pensado para una Raspberry Pi 3, 4 o 5 o un mini PC (funciona en cualquier Linux con Docker). Muy ligero
 (unos 50 MB de RAM), en español y en inglés, con modo claro/oscuro y **sin cookies ni rastreadores** para
 quien visita tu página.
 
@@ -55,7 +55,7 @@ Hecho con Python (FastAPI + SQLite) y JavaScript sin frameworks.
 
 Your own "link in bio" page on your own server, **free and with no fees**. One address to put
 on Instagram, TikTok or your business card, with all your links inside. Built for a Raspberry
-Pi 3, 4 or 5 (it works on any Linux machine with Docker). Very light (about 50 MB of RAM), with
+Pi 3, 4 or 5 or a mini PC (it works on any Linux machine with Docker). Very light (about 50 MB of RAM), with
 light/dark mode and **no cookies or trackers** for the people who visit your page.
 
 **Languages:** Spanish and English. The panel opens in your browser's language and you can
@@ -145,7 +145,7 @@ must type `BORRAR` to confirm). The install, update and uninstall scripts speak 
 
 ## 1. Requisitos
 
-- Una Raspberry Pi 3, 4 o 5 (o cualquier PC o servidor con Linux).
+- Una Raspberry Pi 3, 4 o 5, un mini PC o cualquier PC o servidor con Linux.
 - Docker con el plugin Compose. Si no lo tienes: `curl -fsSL https://get.docker.com | sh`
 - Unos 250 MB de espacio. Los datos ocupan muy poco (casi todo son las fotos de perfil).
 
@@ -211,7 +211,7 @@ Tus datos no se tocan: están en `DATA_DIR`, y tampoco se cambian tu `.env` ni t
 ## 5. App para Android (APK)
 
 > ⚠️ **Antes de nada: la app necesita tu propio servidor EnlacesPanel ya instalado y funcionando**
-> (en una Raspberry Pi o cualquier Linux con Docker). La app es la ventana para editar tu
+> (en una Raspberry Pi, un mini PC o cualquier Linux con Docker). La app es la ventana para editar tu
 > página desde el móvil: sin servidor no hace nada. Si aún no lo tienes, sigue primero los pasos
 > de **[Instalar](#2-instalar)** y comprueba que entras desde el navegador.
 
@@ -283,11 +283,11 @@ Funciona todo igual que en el navegador.
 
 Para que la gente vea tu página desde fuera de casa necesitas una dirección pública con HTTPS.
 
-**A. Pangolin (VPS con tu dominio y Newt en la Pi, sin abrir puertos en el router).**
+**A. Pangolin (VPS con tu dominio y Newt en tu servidor, sin abrir puertos en el router).**
 
 1. En el panel de Pangolin: **Resources → Add Resource**, tipo **HTTP**. Nombre `EnlacesPanel`
    y subdominio `enlaces` (queda `enlaces.tudominio.com`).
-2. **Site:** el de tu Raspberry (donde corre Newt). **Destino:** `http`, la IP de la Pi y el
+2. **Site:** el de tu servidor (donde corre Newt). **Destino:** `http`, la IP del servidor y el
    puerto `8092` (por ejemplo `192.168.1.x:8092`). Guarda: Pangolin pone el certificado https solo.
 3. En **Authentication** del recurso, **quita la autenticación de Pangolin** (Use Platform SSO
    apagado). Las páginas de enlaces son públicas y el panel ya pide usuario y contraseña.
@@ -296,10 +296,10 @@ Para que la gente vea tu página desde fuera de casa necesitas una dirección p�
    (`192.168.1.x:8092`) y escríbelo en **Ajustes → Dominio propio** de esa página.
 
 **B. Otras formas:** **Cloudflare Tunnel** (gratis, sin abrir puertos) o un **proxy inverso con
-HTTPS** en tu Pi (Caddy, Nginx Proxy Manager o Traefik) más un dominio o un DNS dinámico (DuckDNS,
-por ejemplo). Envía el dominio a la IP de la Pi, puerto `8092`.
+HTTPS** en tu servidor (Caddy, Nginx Proxy Manager o Traefik) más un dominio o un DNS dinámico (DuckDNS,
+por ejemplo). Envía el dominio a la IP del servidor, puerto `8092`.
 
-En el panel, **Ajustes** tiene estas mismas guías, con la IP y el puerto de tu Raspberry.
+En el panel, **Ajustes** tiene estas mismas guías, con la IP y el puerto de tu servidor.
 
 Después, en el panel, entra en **Ajustes**:
 
